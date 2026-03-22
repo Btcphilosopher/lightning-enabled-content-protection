@@ -1,0 +1,24 @@
+# LECD — Python dependencies
+# Install with: pip install -r requirements.txt
+
+# Web framework
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+
+# Database ORM
+sqlalchemy==2.0.36
+
+# Cryptography
+cryptography==43.0.3
+
+# HTTP client (for LND REST API calls and client example)
+httpx==0.28.1
+
+# CLI
+click==8.1.8
+
+# Data validation
+pydantic==2.10.3
+
+# Type hints (Python 3.11 has most built-in, but pydantic needs this)
+typing-extensions==4.12.2
