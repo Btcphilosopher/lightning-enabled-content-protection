@@ -278,7 +278,3 @@ To enable pay-per-chunk streaming, derive per-chunk invoices by passing
 `chunk_size=<bytes>` on upload and generating separate invoices per chunk index.
 
 ---
-
-## License
-
-MIT — build on top of this freely.
